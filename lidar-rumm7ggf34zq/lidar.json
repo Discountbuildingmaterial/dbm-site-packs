@@ -1,0 +1,98 @@
+{
+  "site": "6 Myee Street, Merrylands NSW 2160 (pack centre GDA2020 MGA56 E 314056.827, N 6253432.661)",
+  "crop_box": {
+    "min_e": 313857,
+    "max_e": 314257,
+    "min_n": 6253233,
+    "max_n": 6253633,
+    "coordinates": "in the files' own CRS (GDA94 / MGA zone 56, EPSG:28356)"
+  },
+  "crop_rules": "Every point class and every return kept; no thinning, no reprojection; original LAS header, scales, offsets and GeoTIFF CRS keys kept. The two tiles meet at E 314000.",
+  "files": [
+    {
+      "file": "lidar_a.laz",
+      "source_tile": "Penrith201906-LID1-C3-AHD_3126252_56_0002_0002.laz",
+      "tile_extent": "E 312000-314000, N 6252000-6254000",
+      "points_in_source_tile": 27324245,
+      "points_kept": 699759,
+      "las_version": "1.2",
+      "point_format": 3,
+      "classes": {
+        "2": 133782,
+        "3": 42091,
+        "4": 15173,
+        "5": 54593,
+        "6": 88522,
+        "7": 19,
+        "12": 365579
+      },
+      "returns": {
+        "1": 614606,
+        "2": 80463,
+        "3": 4633,
+        "4": 57
+      },
+      "z_min_m": 24.57,
+      "z_max_m": 61.25,
+      "header": {
+        "system_identifier": "PDAL",
+        "generating_software": "PDAL 2.2.0 (ff32c2)",
+        "file_creation_date": "2022-02-14"
+      },
+      "crs_as_stated_in_file": {
+        "geokey_epsg": 28356,
+        "wkt": null
+      }
+    },
+    {
+      "file": "lidar_b.laz",
+      "source_tile": "Sydney201906-LID1-C3-AHD_3146252_56_0002_0002.laz",
+      "tile_extent": "E 314000-316000, N 6252000-6254000",
+      "points_in_source_tile": 25178575,
+      "points_kept": 640060,
+      "las_version": "1.2",
+      "point_format": 3,
+      "classes": {
+        "2": 236634,
+        "3": 39474,
+        "4": 21280,
+        "5": 44763,
+        "6": 89550,
+        "7": 8,
+        "12": 208351
+      },
+      "returns": {
+        "1": 590108,
+        "2": 48764,
+        "3": 1179,
+        "4": 9
+      },
+      "z_min_m": 16.36,
+      "z_max_m": 51.8,
+      "header": {
+        "system_identifier": "PDAL",
+        "generating_software": "PDAL 2.2.0 (ff32c2)",
+        "file_creation_date": "2022-02-09"
+      },
+      "crs_as_stated_in_file": {
+        "geokey_epsg": 28356,
+        "wkt": null
+      }
+    }
+  ],
+  "crs": {
+    "horizontal": "GDA94 / MGA zone 56 (EPSG:28356), as stated in both files' GeoTIFF keys and the ELVIS metadata",
+    "vertical": "AHD71 (local geoid model), metres",
+    "relation_to_site_pack": "The site pack (aerial, lots, terrain, site.glb) is GDA2020 / MGA zone 56 (EPSG:7856). Here GDA94 coordinates are ~1.4 m south and ~0.5 m west of GDA2020 for the same ground. To overlay on the pack: E_2020 = E_94 + 0.506, N_2020 = N_94 + 1.409 (ICSM GDA94->GDA2020 at this site; good to a few cm). Heights (AHD) need no change."
+  },
+  "capture": {
+    "start": "2019-06-29",
+    "end": "2019-07-10",
+    "note": "Newest NSW point cloud available on ELVIS for this site (no 2020 set exists here). Sensor ALS80; accuracy 0.3 m vertical, 0.8 m horizontal (95% CI); ~7.3 points/m2 average."
+  },
+  "classification": "ICSM Level 3: 2 ground, 3 low veg, 4 medium veg, 5 high veg, 6 building, 7 noise (low), 12 overlap/redundant",
+  "source": "ELVIS - Elevation and Depth - Foundation Spatial Data (elevation.fsdf.org.au), NSW Government - Spatial Services, Point Clouds, AHD; order DATA_63670",
+  "extracted": "2026-12-01 (tiles ordered from ELVIS and cropped on this date)",
+  "credit": "© Department of Customer Service (DCS Spatial Services). Licensed under Creative Commons Attribution 3.0 Australia. Extracted 2026-12-01.",
+  "licence": "CC BY 3.0 AU (https://creativecommons.org/licenses/by/3.0/au/). DCS requires derived products to clearly mark the date the extraction occurred (2026-12-01)."
+}
