@@ -1,0 +1,64 @@
+{
+  "epsg": 7856,
+  "crs": "GDA2020 / MGA zone 56",
+  "units": "metres",
+  "image": {
+    "file": "aerial.jpg",
+    "world_file": "aerial.jgw",
+    "width_px": 4000,
+    "height_px": 4000,
+    "metres_per_pixel": 0.075,
+    "source_resolution_m": 0.07,
+    "missing_tiles": 0,
+    "bounds": {
+      "min_e": 313906.827,
+      "min_n": 6253282.661,
+      "max_e": 314206.827,
+      "max_n": 6253582.661
+    },
+    "orientation": "Grid north up (MGA zone 56). True north is 1.12° anticlockwise from straight up.",
+    "grid_convergence_deg": 1.1195,
+    "pixel_to_ground": "Bounds are the outer edges of the image. Pixel (col,row) from the top-left: E = min_e + (col + 0.5) * metres_per_pixel; N = max_n - (row + 0.5) * metres_per_pixel."
+  },
+  "centre": {
+    "lat": -33.84302189,
+    "lng": 150.99033841,
+    "e": 314056.827,
+    "n": 6253432.661,
+    "datum": "GDA2020"
+  },
+  "radius_m": 150,
+  "capture": {
+    "date": "2022-02-16",
+    "note": "Start date of the NSW imagery capture block covering the centre (NSW_Imagery_Dates).",
+    "block": "CHATSWOOD",
+    "native_resolution_cm": 7,
+    "other_captures_in_area": []
+  },
+  "lots": {
+    "file": "lots.geojson",
+    "count": 98,
+    "properties": "lot, section, plan (e.g. DP4652), lot_id (NSW lot//plan id), label, plan_area + plan_area_units, cadid"
+  },
+  "addresses": {
+    "file": "addresses.geojson",
+    "count": 131
+  },
+  "alignment": {
+    "method": "ICSM GDA94 to GDA2020 7-parameter transformation",
+    "imagery_shift_m": {
+      "north": -1.409,
+      "east": -0.506
+    },
+    "note": "NSW's imagery service is still positioned on GDA94, ~1.5 m from GDA2020. That shift was removed while reprojecting, so the aerial, lots.geojson and addresses.geojson all share GDA2020 coordinates and overlay directly. Expect lot lines to sit within a few decimetres of fences: that is the normal accuracy of the cadastre and the imagery, not a datum error."
+  },
+  "credit": "© State of New South Wales (Spatial Services)",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "sources": [
+    "NSW_Imagery (maps.six.nsw.gov.au)",
+    "NSW_Land_Parcel_Property_Theme Lot (portal.spatial.nsw.gov.au)",
+    "NSW_Geocoded_Addressing_Theme AddressPoint (portal.spatial.nsw.gov.au)",
+    "NSW_Imagery_Dates (maps.six.nsw.gov.au)"
+  ],
+  "generated_at": "2026-12-01T02:25:43.467Z"
+}
